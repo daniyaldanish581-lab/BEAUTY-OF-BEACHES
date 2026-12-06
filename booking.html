@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now | Beauty Of Beaches</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="CSS/booking.css">
+</head>
+<body>
+    <a href="index.html" class="btn btn-book"><h6>Back to Home</h6> </a>
+      
+
+
+<div class="container book-wrap">
+    <div class="book-card">
+
+        <div class="book-head">
+            <h3>Book Your Beach Trip</h3>
+            <p>Fill this form for booking your beach</p>
+        </div>
+
+        <div class="book-body">
+
+            <form id="bookForm">
+                <div class="form-row">
+                    <div class="form-group col-md-6">
+                        <label for="bName">Full Name</label>
+                        <input type="text" id="bName" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label for="bEmail">Email</label>
+                        <input type="email" id="bEmail" class="form-control" placeholder="Your email.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-md-6">
+                        <label for="bPhone">Phone Number</label>
+                        <input type="tel" id="bPhone" class="form-control" placeholder="+92 300 1234567" pattern="[0-9+ ]{10,15}" title="Sirf number aur + likhein (10 se 15 digits)" required>
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label for="bZone">Zone</label>
+                        <select id="bZone" class="form-control" required>
+                            <option value="">Choose your zone</option>
+                            <option>North Zone</option>
+                            <option>South Zone</option>
+                            <option>East Zone</option>
+                            <option>West Zone</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-md-6">
+                        <label for="bPlace">Destination</label>
+                        <select id="bPlace" class="form-control" required>
+                     <option value="">Choose Beach</option>
+                     <option>Navagio Beach, Greece</option>
+                     <option>Elafonissi Beach, Greece</option>
+                     <option>Praia da Marinha, Portugal</option>
+                     <option>Benagil Beach, Portugal</option>
+                     <option>Maya Bay, Thailand</option>
+                     <option>La Pelosa Beach, Italy</option>
+                     <option>Bondi Beach, Australia</option>
+                     <option>Whitehaven Beach, Australia</option>
+                     <option>Wineglass Bay, Australia</option>
+                     <option>Cancun Beach, Mexico</option>
+                     <option>Tulum Beach, Mexico</option>
+                     
+         </select>
+                    </div>
+                    <div class="form-group col-md-6">
+                        <label for="bTravel">Travel By</label>
+                        <select id="bTravel" class="form-control">
+                            <option>Flight</option>
+                            <option>Bus</option>
+                            <option>Own Vehicle</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-md-4">
+                        <label for="bIn">Check-In Date</label>
+                        <input type="date" id="bIn" class="form-control" required>
+                    </div>
+                    <div class="form-group col-md-4">
+                        <label for="bOut">Check-Out Date</label>
+                        <input type="date" id="bOut" class="form-control" required>
+                    </div>
+                    <div class="form-group col-md-2 col-6">
+                        <label for="bRooms">Rooms</label>
+                        <select id="bRooms" class="form-control">
+                            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+                        </select>
+                    </div>
+                    <div class="form-group col-md-2 col-6">
+                        <label for="bPersons">Persons</label>
+                        <select id="bPersons" class="form-control">
+                            <option>1</option><option>2</option><option>3</option>
+                            <option>4</option><option>5</option><option>6</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="bMsg">Any Query </label>
+                    <textarea id="bMsg" class="form-control" rows="3" placeholder="Any query so you can ask"></textarea>
+                </div>
+
+                <p id="bError" class="text-danger mb-2" style="display:none"></p>
+
+                <button type="submit" class="btn btn-book-submit btn-block">Confirm Booking</button>
+            </form>
+
+            <!-- Booking ke baad ye dikhega -->
+            <div id="bookDone" class="text-center" style="display:none">
+                <div class="done-icon">✔</div>
+                <h4>Booking Request Received!</h4>
+                <p id="bookSummary"></p>
+                <button type="button" id="newBooking" class="btn btn-book-submit">New Booking</button>
+                <a href="index.html" class="btn btn-outline-secondary ml-2 home-btn">Back to Home</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- jQuery pehle, Bootstrap baad mein, phir apni JS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="JS/booking.js"></script>
+</body>
+</html>

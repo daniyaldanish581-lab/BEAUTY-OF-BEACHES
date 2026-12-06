@@ -1,0 +1,150 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #e4f6fb, #bfeeee);
+    min-height: 100vh;
+}
+ .btn-book {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+    padding: 0 26px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: 0.3s;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.btn-book:hover {
+    background: rgb(37, 40, 247) !important;
+    color: white !important;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+.btn-book h6 {
+    margin-top: 10px;
+
+}
+.book-wrap {
+    padding-top: 40px;
+    padding-bottom: 50px;
+    max-width: 850px;
+    margin-top: -50px;
+}
+
+.book-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.book-head {
+    background: linear-gradient(135deg, #12306e, #1b6f73);
+    color: white;
+    padding: 25px 30px;
+}
+
+.book-head h3 {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.book-head p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.book-body {
+    padding: 30px;
+}
+
+.book-card label {
+    
+    font-size: 13px;
+    font-weight: 600;
+    color: #12306e;
+    margin-bottom: 4px;
+}
+
+.book-card .form-control {
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.book-card .form-control:focus {
+    border-color: #f58b3a;
+    box-shadow: 0 0 0 3px rgba(245, 139, 58, 0.25);
+}
+
+.btn-book-submit {
+    background: #12306e;
+    color: white;
+    border-radius: 60px;
+    padding: 10px 30px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-book-submit:hover {
+    background: #ffde3a;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.home-btn {
+    border-radius: 60px;
+    padding: 10px 30px;
+    font-weight: 600;
+}
+
+/* ---------- booking ke baad ---------- */
+.done-icon {
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    margin: 10px auto 15px;
+    border-radius: 50%;
+    background: #5fc47a;
+    color: white;
+    font-size: 34px;
+}
+
+#bookSummary {
+    background: #eaf8f7;
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-align: left;
+    line-height: 1.9;
+    margin: 15px 0 20px;
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 768px) {
+    .book-body {
+        padding: 20px;
+    }
+
+    .book-head {
+        padding: 20px;
+    }
+
+    .book-logo {
+        font-size: 1.05rem;
+    }
+}
