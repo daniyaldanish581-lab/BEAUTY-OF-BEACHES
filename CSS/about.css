@@ -1,0 +1,1149 @@
+
+.my-nav {
+    position: absolute;
+    top: 18px;
+    left: 0;
+    right: 0;
+    z-index: 20;
+}
+
+.my-nav .bar {
+    background: white;
+    border-radius: 12px;
+    padding: 10px 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* logo aur naam */
+.my-nav .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+    font-weight: 700;
+    color: #12306e;
+}
+
+.my-nav .navbar-brand h4,
+.my-nav .navbar-brand span {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #12306e;
+    line-height: 1;
+    margin: 0;
+    transition: 0.3s;
+}
+
+.my-nav .navbar-brand h4:hover,
+.my-nav .navbar-brand:hover span {
+    color: #3d43ff;
+    transform: translateX(5px);
+}
+
+.nav-logo {
+    height: 45px;
+    width: auto;
+    transition: 0.3s;
+}
+
+.my-nav .navbar-brand:hover .nav-logo {
+    transform: rotate(-8deg) scale(1.1);
+}
+
+/* menu links */
+.my-nav .nav-link {
+    color: #111 !important;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 22px !important;
+    transition: 0.3s;
+}
+
+
+
+
+.my-nav .nav-link:hover {
+    color: #1351ce !important;
+}
+
+/* Book Now button */
+.my-nav .btn-book {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+    padding: 0 26px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.my-nav .btn-book:hover {
+    background: rgb(37, 40, 247) !important;
+    color: white !important;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* ==========================================================
+   INNER PAGES (navbar ke liye jagah, peeche rang nahi)
+   ========================================================== */
+.page-wrap {
+    position: relative;
+    padding-top: 125px;
+    padding-bottom: 50px;
+    min-height: 75vh;
+}
+
+.sec-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: #12306e;
+}
+
+/* ==========================================================
+   ABOUT PAGE
+   ========================================================== */
+.ab-banner {
+    text-align: center;
+    color: white;
+    padding: 55px 20px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+   background: linear-gradient( 98.7deg,  rgba(6,238,243,1) 10.6%, rgba(34,126,209,1) 72.2%, rgba(35,44,51,1) 122.5%, rgba(35,44,51,1) 122.5% );
+    background-color: #1b6f73;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    font-size: 50px;
+    font-weight:800px;
+}
+
+.ab-banner h2 {
+    font-family :Verdana, Geneva, Tahoma, sans-serif
+   
+}
+
+.ab-banner h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #ffee51;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+.ab-banner p {
+    margin: 12px 0 0;
+    font-size: 16px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.ab-block {
+    margin-bottom: 30px;
+}
+
+/* who we are */
+.ab-photo {
+    height: 380px;
+    border-radius: 20px;
+    background: #2a9d9a url(images/about.jpg) center/cover;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.4s;
+}
+
+.ab-photo:hover {
+    transform: scale(1.02);
+}
+
+.ab-small {
+    color: #f58b3a;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.ab-head {
+    color: #12306e;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* mission, vision, values */
+.ab-card {
+    background: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 16px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.ab-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.ab-icon {
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    color: white;
+    font-size: 28px;
+}
+
+.ab-card h5 {
+    font-weight: 700;
+    color: #12306e;
+}
+
+.ab-card p {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* numbers */
+.ab-stats {
+    padding: 40px 15px 20px;
+    margin: 20px 0 40px;
+    border-radius: 16px;
+    color: white;
+    background: linear-gradient(135deg, #12306e, #1b6f73);
+}
+
+.ab-stats h2 {
+    font-size: 44px;
+    font-weight: 700;
+    color: #f5b942;
+}
+
+.ab-stats p {
+    letter-spacing: 1px;
+}
+
+/* sub heading */
+.ab-title {
+    text-align: center;
+    color: #12306e;
+    font-weight: 700;
+    margin: 20px 0 30px;
+}
+
+.ab-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #f58b3a;
+    margin: 10px auto 0;
+}
+
+/* team */
+.ab-team {
+    background: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.ab-team:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.ab-avatar {
+    width: 100px;
+    height: 100px;
+    line-height: 92px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background-color: #2a9d9a;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    font-size: 40px;
+    border: 4px solid #eaf8f7;
+}
+
+.ab-team h6 {
+    font-weight: 700;
+    color: #12306e;
+    margin-bottom: 2px;
+}
+
+.ab-team p {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 0;
+}
+
+/* contact */
+.ab-contact {
+    background: #eaf8f7;
+    padding: 28px 15px;
+    border-radius: 16px;
+    transition: 0.4s;
+}
+
+.ab-contact:hover {
+    background: #12306e;
+    color: white;
+    transform: translateY(-6px);
+}
+
+.ab-contact i {
+    font-size: 30px;
+    color: #f58b3a;
+    margin-bottom: 10px;
+}
+
+.ab-contact h6 {
+    font-weight: 700;
+}
+
+.ab-contact p {
+    margin-bottom: 0;
+}
+
+/* ==========================================================
+   RESPONSIVE (hamesha sab se neeche rahe)
+   ========================================================== */
+html,
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ---------- LAPTOP (1199px tak) ---------- */
+@media (max-width: 1199px) {
+    .my-nav .nav-link {
+        padding: 8px 12px !important;
+        font-size: 13px;
+    }
+
+    .hero-text h1 {
+        font-size: 48px;
+    }
+}
+
+/* ---------- TABLET (991px tak) ---------- */
+@media (max-width: 991px) {
+
+    /* navbar: hamburger menu */
+    .my-nav .navbar-collapse {
+        padding-top: 10px;
+        text-align: center;
+        max-height: 70vh;
+        overflow-y: auto;
+    }
+
+    .my-nav .nav-link {
+        padding: 12px 5px !important;
+        font-size: 15px;
+        border-bottom: 1px solid #eef3f3;
+    }
+
+    .visitor {
+        display: inline-block;
+        margin: 12px 0 8px;
+    }
+
+    .my-nav .btn-book {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    /* slider */
+    .slide {
+        height: 680px;
+    }
+
+    .hero-text {
+        top: 130px;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    /* booking bar: 2 columns */
+    .booking {
+        flex-wrap: wrap;
+        border-radius: 24px;
+        bottom: 70px;
+        left: 5%;
+        width: 90%;
+        padding: 14px;
+    }
+
+    .booking .item {
+        flex: 0 0 48%;
+        margin: 6px 1%;
+    }
+
+    .booking .line {
+        display: none;
+    }
+
+    .booking .search {
+        width: 100%;
+        height: 40px;
+        border-radius: 20px;
+        margin-top: 6px;
+    }
+
+    /* cards */
+    .places-wrap {
+        margin-top: -50px;
+    }
+
+    .place {
+        height: 260px;
+    }
+
+    /* inner pages */
+    .page-wrap {
+        padding-top: 115px;
+    }
+
+    .sec-title {
+        font-size: 30px;
+    }
+
+    /* footer */
+    .foot-col {
+        border-right: none;
+    }
+}
+
+/* ---------- MOBILE (767px tak) ---------- */
+@media (max-width: 767px) {
+
+    /* navbar */
+    .my-nav {
+        top: 10px;
+    }
+
+    .my-nav .bar {
+        padding: 8px 12px;
+    }
+
+    .nav-logo {
+        height: 34px;
+    }
+
+    .my-nav .navbar-brand h4,
+    .my-nav .navbar-brand span {
+        font-size: 1rem;
+    }
+
+    /* slider */
+    .slide {
+        height: 720px;
+    }
+
+    .hero-text {
+        top: 110px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-text h1::after {
+        width: 60px;
+        height: 3px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    /* booking bar: ek ke neeche ek */
+    .booking {
+        bottom: 60px;
+        padding: 12px;
+    }
+
+    .booking .item {
+        flex: 0 0 100%;
+        margin: 5px 0;
+    }
+
+    /* cards: 2 ek line mein */
+    .places-wrap {
+        margin-top: -45px;
+    }
+
+    .places-box {
+        padding: 10px;
+    }
+
+    .place {
+        height: 210px;
+        padding: 10px;
+    }
+
+    .place h4 {
+        font-size: 1.05rem;
+    }
+
+    .btn-itin {
+        width: 100%;
+        font-size: 11px;
+        padding: 6px 4px;
+    }
+
+    /* inner pages */
+    .page-wrap {
+        padding-top: 95px;
+        padding-bottom: 40px;
+    }
+
+    .sec-title {
+        font-size: 24px;
+    }
+
+    .gal-page .thumb {
+        height: 130px;
+    }
+
+    .polaroid {
+        float: none;
+        margin: 0 auto 15px;
+    }
+
+    .hl-row {
+        flex-wrap: wrap;
+    }
+
+    .hl-item {
+        flex: 0 0 50%;
+        margin-bottom: 15px;
+        border-right: none;
+    }
+
+    .brochure-panel p {
+        width: 100%;
+    }
+
+    .brochure-img {
+        display: none;
+    }
+
+    .ad-panel h2 {
+        font-size: 1.5rem;
+    }
+
+    /* about */
+    .ab-banner {
+        padding: 35px 15px;
+    }
+
+    .ab-banner h2 {
+        font-size: 30px;
+    }
+
+    .ab-photo {
+        height: 250px;
+    }
+
+    .ab-stats h2 {
+        font-size: 32px;
+    }
+
+    /* footer */
+    .foot {
+        text-align: center;
+        padding-bottom: 70px;
+    }
+
+    .foot-logo {
+        font-size: 24px;
+    }
+
+    /* ticker aur upar jaane ka button */
+    .ticker {
+        font-size: 12px;
+        padding: 7px 0;
+    }
+
+    .to-top {
+        right: 12px;
+        bottom: 50px;
+        width: 38px;
+        height: 38px;
+        line-height: 36px;
+    }
+}
+
+/* ---------- CHHOTA PHONE (400px tak) ---------- */
+@media (max-width: 400px) {
+    .hero-text h1 {
+        font-size: 24px;
+    }
+
+    .my-nav .navbar-brand h4,
+    .my-nav .navbar-brand span {
+        font-size: 0.9rem;
+    }
+
+    .place {
+        height: 190px;
+    }
+
+    .booking .item {
+        font-size: 12px;
+    }
+}
+
+/* ---------- touch screen par button kam se kam 44px ---------- */
+@media (hover: none) {
+    .btn {
+        min-height: 44px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #43525b;
+    background: #f5f8f8;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.7;
+}
+
+.my-nav .bar {
+    box-shadow: 0 10px 30px rgba(18, 48, 67, 0.12);
+}
+
+.my-nav .navbar-brand h4 {
+    font-family: "Poppins", sans-serif;
+}
+
+
+.page-wrap {
+    padding-top: 132px;
+    padding-bottom: 82px;
+}
+
+.ab-banner {
+    position: relative;
+    display: flex;
+    min-height: 430px;
+    align-items: center;
+    margin-bottom: 76px;
+    overflow: hidden;
+    padding: 64px clamp(28px, 7vw, 96px);
+    border-radius: 24px;
+    background:
+        linear-gradient(90deg, rgba(5, 28, 43, 0.82), rgba(5, 28, 43, 0.38) 65%, rgba(5, 28, 43, 0.14)),
+        url("../IMAGES/Tropical Beach Horizon Panorama.png") center 54% / cover;
+    box-shadow: 0 18px 45px rgba(16, 54, 72, 0.18);
+    text-align: left;
+}
+
+.ab-banner-content {
+    max-width: 700px;
+}
+
+.ab-banner .ab-eyebrow,
+.ab-stats-heading .ab-eyebrow {
+    margin-bottom: 14px;
+    color: #c3f1e8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-left : -10px;
+}
+
+.ab-banner h1 {
+    margin: 0;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 700;
+    line-height: 1.12;
+    text-shadow: 0 3px 20px rgba(0, 0, 0, 0.2);
+}
+
+.ab-banner h6 {
+    color:#ffffff;
+   
+}
+.ab-banner-copy {
+    max-width: 530px;
+    margin: 20px 0 26px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 17px;
+}
+
+.ab-hero-link,
+.ab-approach-link {
+    display: inline-flex;
+    height: 40px;
+    align-items: center;
+    gap: 12px;
+    margin-left: -10px;
+    padding: 0 22px;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 30px;
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.ab-hero-link:hover {
+    transform: translateY(-2px);
+    background: #000000;
+    color: #000000 ;
+}
+
+.ab-block {
+    margin-bottom: 86px;
+}
+
+.ab-photo {
+    position: relative;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #2a9d9a url("../IMAGES/rocks-beach-surrounded-by-greenery-sea-sunlight-praslin-seychelles.jpg") center / cover;
+    box-shadow: 0 18px 38px rgba(19, 53, 68, 0.16);
+}
+
+.ab-photo::after {
+    position: absolute;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    padding: 11px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 12px;
+    background: rgba(12, 35, 46, 0.58);
+    color: #fff;
+    content: "A world of coastlines to discover";
+    font-size: 13px;
+    letter-spacing: 0.3px;
+    backdrop-filter: blur(8px);
+}
+
+.ab-small {
+    margin-bottom: 10px;
+    color: #238a85;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ab-head {
+    max-width: 520px;
+    margin-bottom: 18px;
+    color: #123b50;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(30px, 3.2vw, 42px);
+    line-height: 1.2;
+}
+
+.ab-block .col-md-6:last-child > p:not(.ab-small) {
+    color: #64737b;
+    font-size: 15px;
+}
+
+.btn-teal-pill {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+    padding: 0 22px;
+    border-radius: 30px;
+    background: #147c7b;
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-teal-pill:hover {
+    transform: translateY(-2px);
+    background: #ffed46;
+    color: #fff;
+}
+
+.ab-values-section {
+    margin-bottom: 74px;
+    padding: 66px 34px 40px;
+    border: 1px solid #e8eeee;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0 14px 40px rgba(18, 48, 67, 0.05);
+}
+
+.ab-values-section .ab-block {
+    margin-bottom: 0;
+}
+
+.ab-section-intro {
+    max-width: 650px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.ab-section-intro > p:last-child {
+    margin: 14px 0 0;
+    color: #718087;
+}
+
+.ab-title {
+    margin: 0;
+    color: #123b50;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(28px, 3vw, 36px);
+}
+
+.ab-title::after {
+    width: 48px;
+    height: 3px;
+    margin-top: 16px;
+    background: #2a9d9a;
+}
+
+.ab-card {
+    padding: 32px 26px;
+    border: 1px solid #edf1f1;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(18, 48, 67, 0.05);
+}
+
+.ab-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(18, 48, 67, 0.1);
+}
+
+.ab-icon {
+    width: 62px;
+    height: 62px;
+    line-height: 62px;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.c-teal {
+    background: #218c86;
+}
+
+.c-blue {
+    background: #416e9b;
+}
+
+.c-orange {
+    background: #d78a4b;
+}
+
+.ab-card h5 {
+    margin-bottom: 10px;
+}
+
+.ab-card p {
+    line-height: 1.7;
+}
+
+.ab-stats {
+    display: grid;
+    grid-template-columns: 0.9fr 2fr;
+    align-items: center;
+    gap: 28px;
+    margin: 0 0 76px;
+    padding: 42px;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #102e4c, #176b70);
+    box-shadow: 0 18px 40px rgba(16, 46, 76, 0.15);
+}
+
+.ab-stats-heading h2 {
+    margin: 0;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    line-height: 1.25;
+}
+
+.ab-stats .row {
+    margin: 0;
+}
+
+.ab-stats .row > div {
+    padding: 10px;
+}
+
+.ab-stats .ab-stat-value {
+    margin: 0;
+    color: #f4c86a;
+    font-size: clamp(30px, 3.4vw, 42px);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.ab-stats .row > div > p:last-child {
+    margin: 8px 0 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.ab-approach {
+    position: relative;
+    display: flex;
+    min-height: 270px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 76px;
+    overflow: hidden;
+    padding: 48px clamp(28px, 6vw, 72px);
+    border-radius: 24px;
+    background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(0,122,255,1) 0.3%, rgba(0,51,102,1) 90.1% );
+}
+
+.ab-approach-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 610px;
+}
+
+.ab-approach h2 {
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(30px, 4vw, 42px);
+}
+.ab-approach p {
+    color: #ffffff;
+}
+.ab-approach h5 {
+    color : #ffffff;
+ 
+}
+
+.ab-approach-copy > p:not(.ab-small) {
+    max-width: 560px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.ab-approach-link {
+    height : 35px;
+    border: 0;
+    background: #fff235;
+    color: #fff;
+}
+.ab-approach-link h6 {
+    color : #ffffff;
+}
+
+.ab-approach-link:hover {
+    transform: translateY(-2px);
+    background: #000000;
+    color:#ffffff;
+    
+}
+
+.ab-approach-mark {
+    display: grid;
+    width: 150px;
+    height: 150px;
+    flex: 0 0 150px;
+    place-items: center;
+    border: 1px solid rgba(20, 124, 123, 0.2);
+    border-radius: 50%;
+    color: rgb(255, 255, 255);
+    font-size: 76px;
+}
+
+.ab-contact-section {
+    margin-bottom: 20px;
+}
+
+.ab-contact {
+    display: block;
+    height: 100%;
+    padding: 30px 20px;
+    border: 1px solid #e5eeee;
+    box-shadow: #83ecff 2px 5px 5px;
+    border-radius: 18px;
+   background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(0,160,187,1) 0%, rgba(0,188,219,0.90) 90% );
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+a.ab-contact:hover {
+    transform: translateY(-4px);
+    border-color: #b6d8d5;
+    box-shadow: 0 12px 28px rgba(18, 48, 67, 0.09);
+    color: #123b50;
+    text-decoration: none;
+}
+
+.ab-contact i {
+    margin-bottom: 14px;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.ab-contact h3 {
+    margin-bottom: 5px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.ab-contact p {
+    margin: 0;
+    color: #ffffff;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.ab-hero-link:focus-visible,
+.btn-teal-pill:focus-visible,
+.ab-approach-link:focus-visible,
+.ab-contact:focus-visible {
+    outline: 3px solid #f4c86a;
+    outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+    .page-wrap {
+        padding-top: 100px;
+        padding-bottom: 56px;
+    }
+
+    .ab-banner {
+        min-height: 380px;
+        margin-bottom: 56px;
+        padding: 42px 28px;
+        border-radius: 20px;
+        background-position: 42% center;
+    }
+
+    .ab-banner-copy {
+        font-size: 15px;
+    }
+
+    .ab-block {
+        margin-bottom: 56px;
+    }
+
+    .ab-photo {
+        height: 310px;
+    }
+
+    .ab-values-section {
+        margin-bottom: 56px;
+        padding: 46px 16px 22px;
+        border-radius: 20px;
+    }
+
+    .ab-stats {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-bottom: 56px;
+        padding: 32px 18px 24px;
+    }
+
+    .ab-stats-heading {
+        max-width: 420px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .ab-stats-heading h2 {
+        font-size: 25px;
+    }
+
+    .ab-approach {
+        min-height: 0;
+        margin-bottom: 56px;
+        padding: 36px 26px;
+    }
+
+    .ab-approach-mark {
+        width: 90px;
+        height: 90px;
+        flex-basis: 90px;
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 575px) {
+    .my-nav {
+        top: 10px;
+    }
+
+    .my-nav .bar {
+        padding: 8px 12px;
+    }
+
+    .my-nav .navbar-brand h4 {
+        font-size: 1rem;
+    }
+
+    .my-nav .nav-link.active::after {
+        display: none;
+    }
+
+    .ab-banner {
+        min-height: 390px;
+        padding: 36px 22px;
+        background-position: 39% center;
+    }
+
+    .ab-banner h1 {
+        font-size: clamp(30px, 8vw, 38px);
+    }
+
+    .ab-approach {
+        align-items: flex-start;
+    }
+
+    .ab-approach-mark {
+        position: absolute;
+        right: -24px;
+        bottom: -30px;
+        opacity: 0.22;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
