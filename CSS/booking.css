@@ -37,6 +37,32 @@ body {
     margin-top: 10px;
 
 }
+
+.booking-nav-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 30px 0;
+}
+
+.booking-nav-actions .btn-book {
+    min-height: 44px;
+    height: auto;
+    align-items: center;
+    margin: 0;
+}
+
+.booking-nav-actions .btn-book h6 {
+    margin: 0;
+}
+
+#bookDone .home-btn {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+}
+
 .book-wrap {
     padding-top: 40px;
     padding-bottom: 50px;
@@ -70,6 +96,17 @@ body {
 
 .book-body {
     padding: 30px;
+}
+
+.selected-room-note:not([hidden]) {
+    margin: 0 0 20px;
+    padding: 12px 16px;
+    border-left: 4px solid #1b6f73;
+    border-radius: 8px;
+    background: #eaf8f7;
+    color: #12306e;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .book-card label {
@@ -136,6 +173,10 @@ body {
 
 /* ---------- mobile ---------- */
 @media (max-width: 768px) {
+    .booking-nav-actions {
+        margin: 16px 16px 0;
+    }
+
     .book-body {
         padding: 20px;
     }

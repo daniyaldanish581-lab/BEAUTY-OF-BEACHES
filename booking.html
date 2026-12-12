@@ -10,7 +10,10 @@
     <link rel="stylesheet" href="CSS/booking.css">
 </head>
 <body>
-    <a href="index.html" class="btn btn-book"><h6>Back to Home</h6> </a>
+    <div class="booking-nav-actions">
+        <a href="index.html" id="backButton" class="btn btn-book"><h6>Home</h6></a>
+       
+    </div>
       
 
 
@@ -23,6 +26,8 @@
         </div>
 
         <div class="book-body">
+
+            <p id="selectedRoomNotice" class="selected-room-note" role="status" hidden></p>
 
             <form id="bookForm">
                 <div class="form-row">
@@ -39,7 +44,7 @@
                 <div class="form-row">
                     <div class="form-group col-md-6">
                         <label for="bPhone">Phone Number</label>
-                        <input type="tel" id="bPhone" class="form-control" placeholder="+92 300 1234567" pattern="[0-9+ ]{10,15}" title="Sirf number aur + likhein (10 se 15 digits)" required>
+                        <input type="tel" id="bPhone" class="form-control" placeholder="+92 300 1234567" pattern="[0-9+ ]{10,15}" title="Use 10 to 15 digits, spaces, and an optional plus sign." required>
                     </div>
                     <div class="form-group col-md-6">
                         <label for="bZone">Zone</label>
@@ -116,20 +121,21 @@
                 <button type="submit" class="btn btn-book-submit btn-block">Confirm Booking</button>
             </form>
 
-            <!-- Booking ke baad ye dikhega -->
+            <!-- Shown after submitting the booking request -->
             <div id="bookDone" class="text-center" style="display:none">
                 <div class="done-icon">✔</div>
                 <h4>Booking Request Received!</h4>
                 <p id="bookSummary"></p>
                 <button type="button" id="newBooking" class="btn btn-book-submit">New Booking</button>
-                <a href="index.html" class="btn btn-outline-secondary ml-2 home-btn">Back to Home</a>
+                <a href="index.html" id="doneBackButton" class="btn btn-outline-secondary ml-2 home-btn">Back to previous page</a>
+                <a href="index.html" class="btn btn-outline-secondary ml-2 home-btn">Home</a>
             </div>
 
         </div>
     </div>
 </div>
 
-<!-- jQuery pehle, Bootstrap baad mein, phir apni JS -->
+<!-- Load jQuery, then Bootstrap and the booking script. -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="JS/booking.js"></script>

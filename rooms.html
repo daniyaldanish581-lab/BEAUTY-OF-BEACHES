@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your kind of coastal stay, from barefoot beach escapes to quiet island hideaways.">
+  <title>Coastal Stays | Beauty of Beaches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lm9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="CSS/rooms.css">
+</head>
+
+<body>
+  <header class="my-nav">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-light bar" aria-label="Main navigation">
+        <a class="navbar-brand logo-text" href="index.html">
+          <img src="IMAGES/Beauty of Beaches Travel Emblem.png" alt="" class="nav-logo">
+          <span>Beauty Of Beaches</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="rooms.html">Rooms</a></li>
+            <li class="nav-item"><a class="nav-link" href="activities.html">Activities</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="sitemap.html">Site Map</a></li>
+          </ul>
+          <a href="booking.html" class="btn btn-book">Book Now </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="rooms-hero" aria-labelledby="rooms-title">
+      <div class="rooms-hero-shade"></div>
+      <div class="container rooms-hero-content">
+        
+        <h1 id="rooms-title">Stay a little<br>closer to <em>the sea.</em></h1>
+        <p class="rooms-hero-copy">Find a place that feels like your kind of getaway — slow mornings, salt air, and the shoreline just beyond.</p>
+        <a class="rooms-hero-link" href="#stay-styles">Find your kind of stay <span aria-hidden="true">&darr;</span></a>
+      </div>
+      <span class="rooms-hero-note" aria-hidden="true">A PLACE TO EXHALE</span>
+    </section>
+
+    <section class="stay-section" id="stay-styles" aria-labelledby="stay-title">
+      <div class="container">
+        <div class="stay-heading">
+          <div>
+            <p class="rooms-eyebrow rooms-eyebrow-dark">A STAY THAT FEELS LIKE YOU</p>
+            <h2 id="stay-title">Choose your kind of coast</h2>
+          </div>
+          <p>Some trips call for bare feet in the sand. Others are made for a quiet corner and nowhere to be. Start with the feeling you’re after.</p>
+        </div>
+
+        <div class="stay-filters" id="stayFilters" hidden>
+          <p class="stay-count" id="stayCount" role="status" aria-live="polite">3 stays to explore</p>
+          <div class="stay-filter-list" role="group" aria-label="Filter stays by style">
+            <button class="stay-filter is-active" type="button" data-stay-filter="all" aria-pressed="true">All stays</button>
+            <button class="stay-filter" type="button" data-stay-filter="beach" aria-pressed="false">Beachfront</button>
+            <button class="stay-filter" type="button" data-stay-filter="resort" aria-pressed="false">Resort days</button>
+            <button class="stay-filter" type="button" data-stay-filter="island" aria-pressed="false">Island escapes</button>
+          </div>
+        </div>
+
+        <div class="stay-grid">
+          <article class="stay-card" data-stay-category="beach">
+            <a class="stay-photo" href="room-the-beachfront-escape.html" aria-label="View The beachfront escape">
+              <img src="IMAGES/beautiful-umbrella-chair-around-beach-sea-ocean-with-blue-sky-travel.jpg" alt="A tucked-away tropical beach framed by lush greenery" loading="lazy">
+              <span class="stay-tag">BAREFOOT & BY THE WATER</span>
+            </a>
+            <div class="stay-card-body">
+              <p class="stay-card-kicker">FOR THE BEACH LOVER</p>
+              <h3>The beachfront escape</h3>
+              <p>Wake to the sound of the shore and let the day take its own sweet time.</p>
+              <a class="stay-link" href="room-the-beachfront-escape.html">Explore a beach escape <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="stay-card" data-stay-category="resort">
+            <a class="stay-photo" href="room-the-laid-back-hideaway.html" aria-label="View The laid-back hideaway">
+              <img src="IMAGES/alef-morais-KXdw8_3GFbo-unsplash.jpg" alt="A shaded lounge beside a sunlit resort pool" loading="lazy">
+              <span class="stay-tag">SLOW DAYS, SUNNY VIEWS</span>
+            </a>
+            <div class="stay-card-body">
+              <p class="stay-card-kicker">FOR THE SLOW-DOWN SEEKER</p>
+              <h3>The laid-back hideaway</h3>
+              <p>Find your favourite lounger, order something cool, and stay a while.</p>
+              <a class="stay-link" href="room-the-laid-back-hideaway.html">Explore a slower stay <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="stay-card" data-stay-category="island">
+            <a class="stay-photo" href="room-the-island-daydream.html" aria-label="View The island daydream">
+              <img src="IMAGES/light-view-nature-blue-health.jpg" alt="A quiet island beach edged by clear turquoise water" loading="lazy">
+              <span class="stay-tag">A LITTLE OFF THE MAP</span>
+            </a>
+            <div class="stay-card-body">
+              <p class="stay-card-kicker">FOR THE CURIOUS TRAVELLER</p>
+              <h3>The island daydream</h3>
+              <p>Trade the everyday for open horizons, gentle tides, and a new view.</p>
+              <a class="stay-link" href="room-the-island-daydream.html">Explore an island stay <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stay-details" aria-label="A thoughtful coastal getaway">
+      <div class="container stay-details-inner">
+        <div class="stay-details-intro">
+          <p class="rooms-eyebrow">THE GOOD STUFF IS IN THE DETAILS</p>
+          <h2>Make room<br>for the moments.</h2>
+          <p>Tell us what your perfect coast looks like. We’ll help you find a destination and stay to match your pace.</p>
+          <a class="details-link" href="booking.html">Let’s plan your escape <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="stay-perks">
+          <div class="stay-perk">
+            <span class="perk-icon" aria-hidden="true"><i class="fa fa-map-o"></i></span>
+            <div><i class="fa fa-home"></i><h3>Find your place</h3><p>Browse stays and coastlines that fit the trip you have in mind.</p></div>
+          </div>
+          <div class="stay-perk">
+            <span class="perk-icon" aria-hidden="true"><i class="fa fa-sun-o"></i></span>
+            <div><h3>Set your own pace</h3><p>From lively beach days to a peaceful patch of sand, make it yours.</p></div>
+          </div>
+          <div class="stay-perk">
+            <span class="perk-icon" aria-hidden="true"><i class="fa fa-heart-o"></i></span>
+            <div><h3>Look forward to more</h3><p>Start dreaming now. Your next favourite view is out there.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms-closing">
+      <div class="container rooms-closing-inner">
+        <p class="rooms-eyebrow">A CHANGE OF SCENERY LOOKS GOOD ON YOU</p>
+        <h2>Your next favourite place<br>is waiting by the water.</h2>
+        <a href="booking.html" class="closing-link">Find your coastal escape <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rooms-footer">
+    <div class="container rooms-footer-inner">
+      <a class="footer-brand" href="index.html">Beauty of Beaches</a>
+      <p>Explore &bull; Relax &bull; Dream</p>
+      <a href="about.html">A little about us <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="JS/rooms.js" defer></script>
+</body>
+</html>

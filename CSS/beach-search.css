@@ -1,0 +1,335 @@
+.beach-search-modal {
+    font-family: Poppins, sans-serif;
+}
+
+.beach-search-modal .modal-dialog {
+    width: calc(100% - 1rem);
+    max-width: 760px;
+    margin: 1rem auto;
+}
+
+.beach-search-modal-content {
+    overflow: hidden;
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 18px 48px rgba(18, 48, 110, 0.25);
+}
+
+.beach-search-modal-header,
+.beach-search-modal-footer {
+    padding: 18px 22px;
+    border-color: rgba(18, 48, 110, 0.1);
+}
+
+.beach-search-modal-title {
+    color: #12306e;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.beach-search-modal-close:focus-visible,
+.beach-search-close:focus-visible,
+.beach-search-clear-button:focus-visible,
+.beach-search-chip:focus-visible,
+.beach-search-empty-clear:focus-visible,
+.beach-search-book:focus-visible,
+.beach-search-result-link:focus-visible {
+    outline: 3px solid #f58b3a;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.beach-search-modal-body {
+    padding: 20px 22px 14px;
+}
+
+.beach-search-input-wrap {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    gap: 12px;
+    padding: 0 12px 0 15px;
+    border: 1px solid #cbd6df;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.beach-search-input-wrap:focus-within {
+    border-color: #1b6f73;
+    box-shadow: 0 0 0 3px rgba(27, 111, 115, 0.16);
+}
+
+.beach-search-input-icon {
+    flex: 0 0 auto;
+    color: #1b6f73;
+}
+
+.beach-search-input {
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 8px 0;
+    border: 0;
+    outline: 0;
+    color: #12306e;
+    background: transparent;
+    font: inherit;
+}
+
+.beach-search-input::placeholder {
+    color: #63727b;
+    opacity: 1;
+}
+
+.beach-search-clear-button {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 50%;
+    color: #12306e;
+    background: transparent;
+    cursor: pointer;
+}
+
+.beach-search-clear-button:hover {
+    background: #eef4f4;
+}
+
+.beach-search-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 12px;
+}
+
+.beach-search-chip {
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid #d5e0e4;
+    border-radius: 999px;
+    color: #12306e;
+    background: #fff;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.beach-search-chip:hover {
+    border-color: #1b6f73;
+    background: #edf6f5;
+}
+
+.beach-search-chip-active {
+    border-color: #1b6f73;
+    color: #fff;
+    background: #1b6f73;
+}
+
+.beach-search-chip-active:hover {
+    color: #fff;
+    background: #155e62;
+}
+
+.beach-search-count {
+    margin: 0 0 10px;
+    color: #63727b;
+    font-size: 0.9rem;
+}
+
+.beach-search-results-viewport {
+    max-height: 55vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.beach-search-results {
+    display: grid;
+    gap: 10px;
+}
+
+.beach-search-clear-button[hidden],
+.beach-search-results[hidden],
+.beach-search-empty[hidden] {
+    display: none;
+}
+
+.beach-search-result {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #e1e9ed;
+    border-radius: 12px;
+    background: #fff;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.beach-search-result:hover,
+.beach-search-result:focus-within {
+    border-color: #1b6f73;
+    background: #f7fbfa;
+    box-shadow: 0 4px 14px rgba(18, 48, 110, 0.1);
+}
+
+.beach-search-result-link {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+    border-radius: 8px;
+    color: #12306e;
+    text-decoration: none;
+}
+
+.beach-search-result-link:hover {
+    color: #12306e;
+}
+
+.beach-search-thumbnail {
+    display: block;
+    width: 64px;
+    height: 58px;
+    flex: 0 0 64px;
+    border-radius: 9px;
+    object-fit: cover;
+    background: #e7eff0;
+}
+
+.beach-search-result-copy {
+    display: grid;
+    min-width: 0;
+    gap: 5px;
+}
+
+.beach-search-result-name {
+    overflow-wrap: anywhere;
+    font-size: 0.98rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.beach-search-result-name mark {
+    padding: 0 2px;
+    border-radius: 3px;
+    color: #12306e;
+    background: #ffe0bd;
+}
+
+.beach-search-result-badge {
+    color: #63727b;
+    font-size: 0.8rem;
+    line-height: 1.35;
+}
+
+.beach-search-book,
+.beach-search-empty-clear {
+    display: inline-flex;
+    min-width: 62px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 13px;
+    border: 1px solid #1b6f73;
+    border-radius: 999px;
+    color: #fff;
+    background: #1b6f73;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.beach-search-book:hover,
+.beach-search-empty-clear:hover {
+    border-color: #155e62;
+    color: #fff;
+    background: #155e62;
+}
+
+.beach-search-empty {
+    padding: 28px 16px;
+    border: 1px dashed #cbd6df;
+    border-radius: 12px;
+    color: #63727b;
+    text-align: center;
+}
+
+.beach-search-empty p {
+    margin: 0 0 14px;
+}
+
+.beach-search-empty-clear {
+    min-width: 120px;
+}
+
+.beach-search-modal-footer {
+    justify-content: flex-end;
+}
+
+.beach-search-close {
+    min-height: 44px;
+    min-width: 90px;
+    border-radius: 999px;
+}
+
+@media (max-width: 575.98px) {
+    .beach-search-modal .modal-dialog {
+        margin: 0.5rem auto;
+    }
+
+    .beach-search-modal-header,
+    .beach-search-modal-footer {
+        padding: 14px 16px;
+    }
+
+    .beach-search-modal-body {
+        padding: 16px;
+    }
+
+    .beach-search-filters {
+        gap: 6px;
+    }
+
+    .beach-search-chip {
+        padding: 7px 12px;
+    }
+
+    .beach-search-result {
+        gap: 7px;
+        padding: 8px;
+    }
+
+    .beach-search-result-link {
+        gap: 8px;
+    }
+
+    .beach-search-thumbnail {
+        width: 52px;
+        height: 52px;
+        flex-basis: 52px;
+    }
+
+    .beach-search-book {
+        min-width: 54px;
+        padding: 7px 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .beach-search-chip,
+    .beach-search-result,
+    .beach-search-book,
+    .beach-search-empty-clear {
+        transition: none;
+    }
+}
